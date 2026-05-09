@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #141313;
+  --color-on-background: #e5e2e1;
+  --color-surface: #141313;
+  --color-on-surface: #e5e2e1;
+  --color-on-surface-variant: #c4c7c7;
+  --color-primary: #c9c6c5;
+  --color-primary-fixed: #e5e2e1;
+  --color-outline-variant: #444748;
+  --color-surface-container-low: #1c1b1b;
+  --color-surface-container-lowest: #0e0e0e;
+  --color-surface-variant: #353434;
+
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-inter: "Inter", sans-serif;
+
+  --radius-xl: 1.5rem;
+}
+
+@utility glass-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: inset 1px 1px 0px rgba(255, 255, 255, 0.1);
+}
+
+@utility text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-image: linear-gradient(to right, #e5e2e1, #797777);
+}
+
+@utility btn-luxury {
+  background: linear-gradient(90deg, #1c1b1b 0%, #313030 100%);
+  box-shadow: 0 0 15px rgba(201, 198, 197, 0.2);
+  border: 1px solid rgba(201, 198, 197, 0.3);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background antialiased overflow-x-hidden selection:bg-primary/30;
+  }
+}
